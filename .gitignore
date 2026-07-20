@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Minecraft実行時に生成されるもの
+run/
+
+# その他
+*.log

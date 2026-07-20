@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GDG",
+    "GGG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:green_dye" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "item": "syntheticosmium:synthetic_emerald",
+    "count": 1
+  }
+}

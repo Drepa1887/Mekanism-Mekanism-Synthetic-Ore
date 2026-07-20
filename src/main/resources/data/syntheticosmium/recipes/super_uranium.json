@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GBG",
+    "DUD",
+    "GBG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:glowstone" },
+    "B": { "item": "minecraft:blue_dye" },
+    "D": { "item": "minecraft:diamond" },
+    "U": { "item": "mekanism:ingot_uranium" }
+  },
+  "result": {
+    "item": "syntheticosmium:super_uranium",
+    "count": 1
+  }
+}

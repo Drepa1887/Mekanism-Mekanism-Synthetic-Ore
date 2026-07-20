@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 1,
+    "ingredient": {
+      "item": "syntheticosmium:synthetic_platinum"
+    }
+  },
+  "output": {
+    "item": "syntheticosmium:synthetic_osmium",
+    "count": 1
+  }
+}
