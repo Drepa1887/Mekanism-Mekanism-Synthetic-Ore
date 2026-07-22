@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 1,
+    "ingredient": {
+      "item": "syntheticosmium:synthetic_emerald"
+    }
+  },
+  "output": {
+    "item": "minecraft:emerald",
+    "count": 3
+  }
+}
