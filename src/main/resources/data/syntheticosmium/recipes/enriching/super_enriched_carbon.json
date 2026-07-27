@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 1,
+    "ingredient": {
+      "item": "mekanism:enriched_carbon"
+    }
+  },
+  "output": {
+    "item": "syntheticosmium:super_enriched_carbon",
+    "count": 1
+  }
+}

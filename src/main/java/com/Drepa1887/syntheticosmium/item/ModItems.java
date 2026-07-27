@@ -7,7 +7,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
-import java.util.function.Supplier;
+import java.util.function.Supplier;import net.minecraft.world.item.ArmorItem;
 
 public class ModItems {
 
@@ -30,9 +30,37 @@ public class ModItems {
     public static final RegistryObject<Item> SYNTHETIC_EMERALD =
             registerItem("synthetic_emerald", () -> new Item(new Item.Properties()));
 
+    public static final RegistryObject<Item> SUPER_URANIUM_SWORD =
+            registerItem("super_uranium_sword", () -> new ItemSuperUraniumSword(new Item.Properties()));
 
+    public static final RegistryObject<Item> SUPER_JETPACK =
+            registerItem("super_jetpack", () -> new ItemSuperJetpack(new Item.Properties().stacksTo(1)));
+
+    public static final RegistryObject<Item> SUPER_ARMORED_JETPACK =
+            registerItem("super_armored_jetpack", () -> new ItemSuperArmoredJetpack(new Item.Properties().stacksTo(1)));
+
+    public static final RegistryObject<Item> SUPER_HELMET =
+            registerItem("super_helmet", () -> new ItemSuperArmor(SuperArmorMaterial.SUPER_MATERIAL, ArmorItem.Type.HELMET, new Item.Properties()));
+
+    public static final RegistryObject<Item> SUPER_CHESTPLATE =
+            registerItem("super_chestplate", () -> new ItemSuperArmor(SuperArmorMaterial.SUPER_MATERIAL, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+
+    public static final RegistryObject<Item> SUPER_LEGGINGS =
+            registerItem("super_leggings", () -> new ItemSuperArmor(SuperArmorMaterial.SUPER_MATERIAL, ArmorItem.Type.LEGGINGS, new Item.Properties()));
+
+    public static final RegistryObject<Item> SUPER_BOOTS =
+            registerItem("super_boots", () -> new ItemSuperArmor(SuperArmorMaterial.SUPER_MATERIAL, ArmorItem.Type.BOOTS, new Item.Properties()));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
+
+    public static final RegistryObject<Item> SUPER_ENRICHED_CARBON =
+            registerItem("super_enriched_carbon", () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> SYNTHETIC_FLUORITE =
+            registerItem("synthetic_fluorite", () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> SYNTHETIC_URANIUM =
+            registerItem("synthetic_uranium", () -> new Item(new Item.Properties()));
 }

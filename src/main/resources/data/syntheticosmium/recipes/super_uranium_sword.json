@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " U ",
+    " U ",
+    " S "
+  ],
+  "key": {
+    "U": { "item": "syntheticosmium:super_uranium" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "syntheticosmium:super_uranium_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "WGW",
+    "WWW"
+  ],
+  "key": {
+    "W": { "item": "minecraft:white_dye" },
+    "G": { "item": "minecraft:glass" }
+  },
+  "result": {
+    "item": "syntheticosmium:synthetic_fluorite",
+    "count": 1
+  }
+}

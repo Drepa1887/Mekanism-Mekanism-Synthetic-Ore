@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "syntheticosmium:super_chestplate" },
+    { "item": "mekanism:jetpack" }
+  ],
+  "result": {
+    "item": "syntheticosmium:super_jetpack",
+    "count": 1
+  }
+}

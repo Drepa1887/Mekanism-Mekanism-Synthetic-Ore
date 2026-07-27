@@ -22,6 +22,6 @@ public class ModItemColors {
             long time = System.currentTimeMillis() / 30L; // 数字を大きくすると変化がゆっくりになる
             float hue = (time % 360) / 360.0F;
             return Color.HSBtoRGB(hue, 1.0F, 1.0F);
-        }, ModItems.SUPER_URANIUM.get());
+        }, ModItems.SUPER_URANIUM.get(), ModItems.SUPER_URANIUM_SWORD.get(), ModItems.SUPER_HELMET.get(), ModItems.SUPER_CHESTPLATE.get(), ModItems.SUPER_LEGGINGS.get(), ModItems.SUPER_BOOTS.get());
     }
 }

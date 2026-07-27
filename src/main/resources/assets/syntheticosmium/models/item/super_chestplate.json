@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "syntheticosmium:item/super_chestplate",
+    "layer1": "syntheticosmium:item/super_chestplate_overlay"
+  }
+}

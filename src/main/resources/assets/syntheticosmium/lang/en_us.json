@@ -3,5 +3,16 @@
   "item.syntheticosmium.synthetic_osmium": "Synthetic Osmium",
   "item.syntheticosmium.super_uranium":"super_uranium",
   "item.syntheticosmium.synthetic_emerald": "Synthetic Emerald",
-  "itemGroup.syntheticosmium": "Mekanism Synthetic ore"
+  "itemGroup.syntheticosmium": "Mekanism Synthetic ore",
+  "item.syntheticosmium.super_uranium_sword": "super uranium sword",
+  "item.syntheticosmium.super_helmet": "super uranium helmet",
+  "item.syntheticosmium.super_chestplate": "super uranium chestplate",
+  "item.syntheticosmium.super_leggings": "super uranium leggings",
+  "item.syntheticosmium.super_boots": "super uranium boots",
+  "item.syntheticosmium.super_jetpack": "jetpack and super uranium chestplate",
+  "item.syntheticosmium.super_armored_jetpack": "armored jetpack and super uranium chestplate",
+  "item.syntheticosmium.super_enriched_carbon": "Super-enriched carbon",
+  "item.syntheticosmium.synthetic_fluorite": "Synthetic fluorite",
+  "item.syntheticosmium.synthetic_uranium": "Synthetic uranium"
+
 }

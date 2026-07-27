@@ -22,7 +22,17 @@ public class ModCreativeTabs {
                         output.accept(ModItems.SYNTHETIC_PLATINUM.get());
                         output.accept(ModItems.SYNTHETIC_OSMIUM.get());
                         output.accept(ModItems.SYNTHETIC_EMERALD.get());
+                        output.accept(ModItems.SYNTHETIC_FLUORITE.get());
+                        output.accept(ModItems.SYNTHETIC_URANIUM.get());
                         output.accept(ModItems.SUPER_URANIUM.get());
+                        output.accept(ModItems.SUPER_URANIUM_SWORD.get());
+                        output.accept(ModItems.SUPER_HELMET.get());
+                        output.accept(ModItems.SUPER_CHESTPLATE.get());
+                        output.accept(ModItems.SUPER_LEGGINGS.get());
+                        output.accept(ModItems.SUPER_BOOTS.get());
+                        output.accept(ModItems.SUPER_JETPACK.get());
+                        output.accept(ModItems.SUPER_ARMORED_JETPACK.get());
+                        output.accept(ModItems.SUPER_ENRICHED_CARBON.get());
                     })
                     .build());
 

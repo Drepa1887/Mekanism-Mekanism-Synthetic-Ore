@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "SIS",
+    " G "
+  ],
+  "key": {
+    "G": { "item": "minecraft:green_dye" },
+    "S": { "item": "mekanism:glowstone_dust" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "item": "syntheticosmium:synthetic_uranium",
+    "count": 1
+  }
+}

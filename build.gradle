@@ -56,6 +56,7 @@ dependencies {
 
     // Mekanism本体への参照(濃縮機など既存アイテムを直接参照したい場合用。今回のJSONレシピだけなら必須ではない)
     compileOnly fg.deobf("mekanism:Mekanism:${mekanism_version}:api")
+    compileOnly fg.deobf("mekanism:Mekanism:${mekanism_version}")
     runtimeOnly fg.deobf("mekanism:Mekanism:${mekanism_version}")
 }
 

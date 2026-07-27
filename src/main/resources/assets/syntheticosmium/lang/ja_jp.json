@@ -3,5 +3,15 @@
   "item.syntheticosmium.synthetic_osmium": "人工オスミウム",
   "item.syntheticosmium.super_uranium":"スーパーウラン",
   "item.syntheticosmium.synthetic_emerald": "人工エメラルド",
-  "itemGroup.syntheticosmium": "Mekanism Synthetic ore"
+  "itemGroup.syntheticosmium": "Mekanism Synthetic ore",
+  "item.syntheticosmium.super_uranium_sword": "スーパーウランの剣",
+  "item.syntheticosmium.super_helmet": "スーパーウランのヘルメット",
+  "item.syntheticosmium.super_chestplate": "スーパーウランのチェストプレート",
+  "item.syntheticosmium.super_leggings": "スーパーウランのレギンス",
+  "item.syntheticosmium.super_boots": "スーパーウランのブーツ",
+  "item.syntheticosmium.super_jetpack": "ジェットパック付きスーパーウランのチェストプレート",
+  "item.syntheticosmium.super_armored_jetpack": "装甲ジェットパック付きスーパーウランのチェストプレート",
+  "item.syntheticosmium.super_enriched_carbon": "超濃縮炭素",
+  "item.syntheticosmium.synthetic_fluorite": "人工蛍石",
+  "item.syntheticosmium.synthetic_uranium": "人工ウラン"
 }
